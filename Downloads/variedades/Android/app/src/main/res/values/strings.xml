@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Variedades</string>
+    <string name="texto_boton">Cambiar mensaje</string>
+    <string name="texto_nro1">Número 1</string>
+    <string name="texto_nro2">Número 2</string>
+    <string name="boton_suma">SUMAR</string>
+    <string name="hint_número">Digite el número</string>
+    <string name="texto_usuario">Usuario</string>
+    <string name="texto_clave">Clave</string>
+    <string name="boton_ingresar">INGRESAR</string>
+    <string name="texto_registrar">REGISTRAR</string>
+    <string name="boton_matematicas">MATEMATICAS</string>
+    <string name="boton_geometria">GEOMETRÍA</string>
+    <string name="boton_fisica">FISICA</string>
+    <string name="boton_estadistica">ESTADISTICA</string>
+    <string name="boton_multiplicar">MULTIPLICAR</string>
+    <string name="boton_dividir">DIVIDIR</string>
+    <string name="boton_resta">RESTAR</string>
+    <string name="resultado_texto">Resultado: %1$s</string>
+</resources>
